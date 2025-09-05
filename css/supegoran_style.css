@@ -1,0 +1,407 @@
+@font-face {
+    font-family: "ISOCPEUR";
+    src: url(fonts/ISOCPEUR.ttf);
+}
+
+@font-face {
+    font-family: "MuseoModerno";
+    src: url(fonts/MuseoModerno-Regular.ttf);
+}
+
+@font-face {
+    font-family: "MuseoModerno.Bold";
+    src: url(fonts/MuseoModerno-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #E2E2E2;
+}
+
+.head {
+    max-width: 1620px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 7%;
+}
+
+.logo {
+    max-width: 232px;
+    max-height: 117px;
+    padding-top: 0.9%;
+
+}
+
+.head > nav {
+    display: flex;
+    gap: 60px;
+    padding-top: 5%;
+    max-width: 500px;
+}
+
+.head > nav > a {
+    text-decoration: none;
+    color: #464646;
+    font-size: 18pt;
+    font-family: "ISOCPEUR", sans-serif;
+}
+
+main > p {
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 27pt;
+    margin-top: 2.6%;
+    margin-bottom: 5.8%;
+    margin-left: 41.1%;
+}
+
+.supegoran {
+    display: flex;
+    gap: 3.8%;
+    margin-left: 7.2%;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 22pt;
+}
+
+.supegoran > img {
+    height: 591px;
+    width: 570px;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    gap: 4%;
+    margin-top: 2.4%;
+    white-space: pre-line;
+}
+
+.contain {
+    background-color: rgba(219, 159, 165, .14);
+    padding-top: 2.2%;
+    padding-bottom: 2.2%;
+    margin-top: 5.8%;
+    margin-bottom: 5.8%;
+}
+
+.about {
+    margin-left: 7.2%;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 22pt;
+}
+
+.txt {
+    font-size: 24pt;
+    margin-bottom: 2.4%;
+    margin-left: 8%;
+}
+
+.txt_mini {
+    white-space: pre-line;
+}
+
+.works {
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 24pt;
+    margin-left: 11.1%;
+    margin-top: 5.8%;
+    margin-bottom: 5.8%;
+}
+
+.works > p {
+    margin-bottom: 2.5%;
+    margin-left: 4%;
+}
+
+.pictures {
+    display: flex;
+    flex-direction: column;
+}
+
+.f_row {
+    display: flex;
+    gap: 4.7%;
+    margin-bottom: 4.7%;
+}
+
+.f_row > img {
+    height: 450px;
+    width: 450px;
+    border-radius: 10px;
+}
+
+.s_row > img {
+    height: 450px;
+    width: 450px;
+    border-radius: 10px;
+}
+
+.s_row {
+    display: flex;
+    gap: 4.7%;
+}
+
+footer {
+    background-color: rgba(219, 159, 165, .14);
+    padding-top: 2.2%;
+    padding-bottom: 2.2%;
+}
+
+.cont {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1270px;
+    margin-left: 133px;
+}
+
+.bigger {
+    font-size: 18pt;
+    margin-bottom: 19%;
+}
+
+.up {
+    margin-top: 13%;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+.write {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+.write > nav {
+    display: flex;
+    gap: 20px;
+}
+
+.write > nav > a > img{
+    height: 40px;
+    width: 40px;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+@media (max-width: 1280px) {
+    .head {
+        max-width: 1040px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 150px;
+        height: 82px;
+    }
+    .head > nav {
+        gap: 40px;
+    }
+    .head > nav > a {
+        font-size: 15pt;
+    }
+    .cont {
+        max-width: 830px;
+        margin-left: 124px;
+    }
+    .bigger {
+        font-size: 15pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 12pt;
+    }
+
+    .write {
+        font-size: 12pt;
+    }
+    .write > nav > a > img{
+        height: 30px;
+        width: 30px;
+    }
+    .call {
+        font-size: 12pt;
+    }
+    main > p {
+        font-size: 18pt;
+        margin-top: 50px;
+        margin-bottom: 70px;
+        margin-left: 586px;
+    }
+    .supegoran {
+        font-size: 15pt;
+    }
+    .supegoran > img {
+        height: 350px;
+        width: 350px;
+    }
+    .about {
+        font-size: 15pt;
+        max-width: 1044px;
+    }
+    .txt {
+        font-size: 16pt;
+        margin-bottom: 2.4%;
+        margin-left: 8%;
+    }
+    .works {
+        font-size: 16pt;
+    }
+    .f_row > img {
+        height: 300px;
+        width: 300px;
+    }
+    .s_row > img {
+        height: 300px;
+        width: 300px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .head {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 150px;
+        height: 82px;
+    }
+    .head > nav {
+        gap: 30px;
+    }
+    .head > nav > a {
+        font-size: 15pt;
+    }
+    .cont {
+        max-width: 830px;
+        margin-left: 124px;
+        gap: 20px;
+    }
+    .bigger {
+        font-size: 15pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 12pt;
+    }
+
+    .write {
+        font-size: 12pt;
+    }
+    .write > nav > a > img{
+        height: 30px;
+        width: 30px;
+    }
+    .call {
+        font-size: 12pt;
+    }
+    main > p {
+        font-size: 18pt;
+        margin-top: 40px;
+        margin-bottom: 60px;
+        margin-left: 450px;
+    }
+    .f_row > img {
+        height: 250px;
+        width: 250px;
+    }
+    .s_row > img {
+        height: 250px;
+        width: 250px;
+    }
+}
+
+@media (max-width: 440px) {
+    .head {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 90px;
+        height: 50px;
+    }
+    .head > nav {
+        gap: 20px;
+    }
+    .head > nav > a {
+        font-size: 12pt;
+    }
+    .cont {
+        flex-direction: column;
+        max-width: 140px;
+        margin: 0 auto;
+    }
+    .bigger {
+        font-size: 12pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 9pt;
+    }
+
+    .write {
+        font-size: 9pt;
+    }
+    .write > nav > a > img{
+        height: 20px;
+        width: 20px;
+    }
+    .call {
+        font-size: 9pt;
+    }
+    main > p {
+        font-size: 15pt;
+        margin-top: 30px;
+        margin-bottom: 60px;
+        margin-left: 160px;
+    }
+    .supegoran {
+        font-size: 12pt;
+        flex-direction: column;
+    }
+    .supegoran > img {
+        height: 350px;
+        width: 350px;
+    }
+    .about {
+        font-size: 12pt;
+        max-width: 360px;
+    }
+    .txt {
+        font-size: 15pt;
+        margin-bottom: 2.4%;
+        margin-left: 8%;
+    }
+    .works {
+        font-size: 15pt;
+    }
+    .f_row {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 8%;
+    }
+    .f_row > img {
+        height: 300px;
+        width: 300px;
+    }
+    .s_row{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .s_row > img {
+        height: 300px;
+        width: 300px;
+    }
+}

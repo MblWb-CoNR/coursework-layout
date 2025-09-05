@@ -1,0 +1,308 @@
+@font-face {
+    font-family: "ISOCPEUR";
+    src: url(fonts/ISOCPEUR.ttf);
+}
+
+@font-face {
+    font-family: "MuseoModerno";
+    src: url(fonts/MuseoModerno-Regular.ttf);
+}
+
+@font-face {
+    font-family: "MuseoModerno.Bold";
+    src: url(fonts/MuseoModerno-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #E2E2E2;
+}
+
+.head {
+    max-width: 1620px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 7%;
+}
+
+.logo {
+    max-width: 232px;
+    max-height: 117px;
+    padding-top: 0.9%;
+
+}
+
+.head > nav {
+    display: flex;
+    gap: 60px;
+    padding-top: 5%;
+    max-width: 500px;
+}
+
+.head > nav > a {
+    text-decoration: none;
+    color: #464646;
+    font-size: 18pt;
+    font-family: "ISOCPEUR", sans-serif;
+}
+
+main > p {
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 27pt;
+    margin-top: 2.6%;
+    margin-bottom: 5.8%;
+    margin-left: 46%;
+}
+
+.contain {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1650px;
+    margin-left: 133px;
+    margin-bottom: 5.8%;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    font-size: 24pt;
+    font-family: "ISOCPEUR", sans-serif;
+    gap: 4%;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+footer {
+    background-color: rgba(219, 159, 165, .14);
+    padding-top: 2.2%;
+    padding-bottom: 2.2%;
+}
+
+.cont {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1270px;
+    margin-left: 133px;
+}
+
+.bigger {
+    font-size: 18pt;
+    margin-bottom: 19%;
+}
+
+.up {
+    margin-top: 13%;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+.write {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+.write > nav {
+    display: flex;
+    gap: 20px;
+}
+
+.write > nav > a > img{
+    height: 40px;
+    width: 40px;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+    font-family: "ISOCPEUR", sans-serif;
+    font-size: 15pt;
+}
+
+@media (max-width: 1280px) {
+    .head {
+        max-width: 1040px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 150px;
+        height: 82px;
+    }
+    .head > nav {
+        gap: 40px;
+    }
+    .head > nav > a {
+        font-size: 15pt;
+    }
+    .cont {
+        max-width: 830px;
+        margin-left: 124px;
+    }
+    .bigger {
+        font-size: 15pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 12pt;
+    }
+
+    .write {
+        font-size: 12pt;
+    }
+    .write > nav > a > img{
+        height: 30px;
+        width: 30px;
+    }
+    .call {
+        font-size: 12pt;
+    }
+    main > p {
+        font-size: 18pt;
+        margin-top: 50px;
+        margin-bottom: 70px;
+        margin-left: 586px;
+    }
+    .contain {
+        max-width: 1040px;
+        margin-left: 125px;
+    }
+    .contain > img {
+        height: 440px;
+        width: 600px;
+    }
+    .contacts {
+        font-size: 16pt;
+        gap: 4%;
+    }
+}
+
+@media (max-width: 1040px) {
+    .head {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 150px;
+        height: 82px;
+    }
+    .head > nav {
+        gap: 30px;
+    }
+    .head > nav > a {
+        font-size: 15pt;
+    }
+    .cont {
+        max-width: 830px;
+        margin-left: 124px;
+        gap: 20px;
+    }
+    .bigger {
+        font-size: 15pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 12pt;
+    }
+
+    .write {
+        font-size: 12pt;
+    }
+    .write > nav > a > img{
+        height: 30px;
+        width: 30px;
+    }
+    .call {
+        font-size: 12pt;
+    }
+    main > p {
+        font-size: 18pt;
+        margin-top: 40px;
+        margin-bottom: 60px;
+        margin-left: 450px;
+    }
+    .contain {
+        max-width: 820px;
+        margin-left: 105px;
+    }
+    .contain > img {
+        height: 300px;
+        width: 460px;
+    }
+    .contacts {
+        font-size: 16pt;
+        gap: 4%;
+    }
+}
+
+@media (max-width: 440px) {
+    .head {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+    .logo > img {
+        width: 90px;
+        height: 50px;
+    }
+    .head > nav {
+        gap: 20px;
+    }
+    .head > nav > a {
+        font-size: 12pt;
+    }
+    .cont {
+        flex-direction: column;
+        max-width: 140px;
+        margin: 0 auto;
+    }
+    .bigger {
+        font-size: 12pt;
+        margin-bottom: 19%;
+    }
+    .time {
+        font-size: 9pt;
+    }
+
+    .write {
+        font-size: 9pt;
+    }
+    .write > nav > a > img{
+        height: 20px;
+        width: 20px;
+    }
+    .call {
+        font-size: 9pt;
+    }
+    main > p {
+        font-size: 15pt;
+        margin-top: 30px;
+        margin-bottom: 60px;
+        margin-left: 161px;
+    }
+    .contain {
+        flex-direction: column;
+        max-width: 380px;
+        margin-left: 32px;
+        gap: 30px;
+    }
+    .contain > img {
+        height: 281px;
+        width: 380px;
+    }
+    .contacts {
+        font-size: 16pt;
+        gap: 4%;
+        text-align: center;
+    }
+}
